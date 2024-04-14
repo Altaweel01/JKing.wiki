@@ -21,5 +21,11 @@
 
 ## Constraints 
 
+1. The system must comply with local,  including licensing, insurance, and data protection laws.
+2. The system must ensure the security of user data, including personal information and payment details.
+
+## Actors/ Roles 
+
+
 
 
