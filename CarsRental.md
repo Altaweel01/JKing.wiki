@@ -29,5 +29,12 @@
 * Customer: The primary actor who interacts with the system to search for available cars.
 * Admin: Responsible for managing the car rental system.
 
+## Assumptions
+
+1. Internet Connectivity: The system assumes users have access to the internet to browse available cars, make reservations, and manage bookings.
+2. Data Accuracy: The system assumes that the information provided about available cars, pricing, and rental terms is accurate and up to date. 
+3. Payment Processing: It is assumed that the payment processing system integrated into the rental platform operates securely and reliably, handling 
+   transactions without significant interruptions or errors.
+
 
 
