@@ -26,6 +26,8 @@
 
 ## Actors/ Roles 
 
+* Customer: The primary actor who interacts with the system to search for available cars.
+* Admin: Responsible for managing the car rental system.
 
 
 
